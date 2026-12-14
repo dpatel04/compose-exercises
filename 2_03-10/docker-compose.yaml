@@ -1,0 +1,11 @@
+services:
+  frontend:
+    image: dhruvilp23/example-frontend
+    ports:
+      - 127.0.0.1:5001:5001
+  backend:
+    image: dhruvilp23/example-backend
+    ports:
+      - 127.0.0.1:8080:8080
+    environment:
+      - REQUEST_ORIGIN=http://localhost:5001
